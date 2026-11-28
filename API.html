@@ -1,0 +1,56 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURRENCY CONVERTER</title>
+    <style>
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="currency.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <h2>Currency converter</h2>
+        <form>
+            <div class="amount">
+            <p>Enter Amont</p>
+            <input type="text" value="100" placeholder="Enter amount">
+            </div>
+            <div class="dropdwon">
+
+                <div class="From">
+                    <p>FROM</p>
+                    <div class="select-container">
+                    <img src="https://flagsapi.com/US/flat/64.png">
+                        <select name="From"></select>
+                    </div>
+                </div>
+
+                <br>
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                <div class="to">
+                    <p>TO</p>
+                    <div class="select-container">
+                    <img src="https://flagsapi.com/IN/flat/64.png">
+                     <select name="to"> </select>
+                    </div>
+
+                </div>
+            </div>
+            <div class="msg">
+                1 USD == 94.46
+            </div>
+            <button>GET Exachange Rate</button>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="codes.js"></script>
+</body>
+
+</html>
